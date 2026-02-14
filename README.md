@@ -113,6 +113,3 @@ SSSSS Inter College Bahuara | 2020 | 70%
 
 ---
 
-### 💡 Open to internship opportunities and collaborative projects!
-
-⭐️ From [username](https://github.com/username)
