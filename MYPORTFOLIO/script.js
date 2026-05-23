@@ -1,6 +1,5 @@
 const words = [
   "Software Developer",
-  "Python Developer",
   "Problem Solver",
   "B.Tech CSE Student"
 ];
