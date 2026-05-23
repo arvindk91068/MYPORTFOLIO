@@ -99,11 +99,7 @@ SSSSS Inter College Bahuara | 2022 | 79%
 SSSSS Inter College Bahuara | 2020 | 70%
 
 ## 🎯 What I'm Currently Doing
-
-- 🔭 Working on advanced Machine Learning projects
-- 🌱 Learning Cloud Technologies (AWS, Azure)
 - 👯 Looking to collaborate on Open Source projects
-- 💬 Ask me about Data Science, Web Development, or Machine Learning
 
 ## 📊 GitHub Stats
 
