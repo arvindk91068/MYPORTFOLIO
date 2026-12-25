@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=6C63FF&center=true&vCenter=true&width=620&lines=Final-year+CSE+student+%28AI%2FML+%26+Data+Science%29;Python+%7C+Flask+%7C+TensorFlow;Building+AI+%2B+Web+projects" alt="Typing animation">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=6C63FF&center=true&vCenter=true&width=620&lines=B.Tech+CSE+(AI%2FML+%26+Data+Science)+'27;Python+%7C+TensorFlow+%7C+Flask+%7C+React;Building+AI+%2B+Web+projects+with+Grad-CAM" alt="Typing animation">
 </p>
 
 <p align="center">
@@ -12,16 +12,22 @@
   <a href="https://github.com/arvindk91068"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 </p>
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=arvindk91068&label=Profile%20views&color=6C63FF&style=for-the-badge" alt="Profile views">
+  <img src="https://img.shields.io/github/followers/arvindk91068?label=Followers&style=for-the-badge&logo=github&color=6C63FF" alt="GitHub followers">
+</p>
+
 ---
 
 ## 🚀 About Me
 
-- 🎓 B.Tech CSE (AI/ML & Data Science), **ABES Engineering College** (AKTU), July 2023 to Expected July 2027
-- 📍 Ghaziabad, Uttar Pradesh, India
-- 🔭 Building deep-learning projects with Flask web apps and explainable AI (Grad-CAM)
-- 🌱 Learning cloud technologies and improving my DSA
-- 💡 Interested in AI/ML, web development and data analytics
-- 👯 Open to collaborating on open-source projects
+I'm a **B.Tech CSE (AI/ML & Data Science)** student at **ABES Engineering College** (AKTU), graduating in **2027**, with a passion for building practical AI systems and the web apps that bring them to users.
+
+- 🔭 **Currently building:** deep-learning projects wrapped in Flask web apps, with explainable AI (**Grad-CAM**) so users can see *why* a model made a decision
+- 🌱 **Learning:** cloud deployment (AWS/GCP basics) and strengthening my **DSA** for interviews
+- 💡 **Interested in:** AI/ML, full-stack web development, data analytics and business intelligence
+- 👯 **Open to:** collaborating on open-source projects and internship opportunities
+- 📍 **Based in:** Ghaziabad, Uttar Pradesh, India
 
 ---
 
@@ -61,13 +67,14 @@
 </p>
 
 <p>
-  <b>Tools</b><br>
+  <b>Tools & Platforms</b><br>
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
   <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub">
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" alt="Postman">
   <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite">
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square" alt="VS Code">
-  <img src="https://img.shields.io/badge/Excel-217346?style=flat-square" alt="Excel">
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code">
+  <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Excel">
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter">
 </p>
 
 ---
@@ -76,23 +83,17 @@
 
 <table>
   <tr>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h3>🫁 PulmoScan AI</h3>
       <b>Pneumonia detection from chest X-rays</b>
       <p>VGG16 transfer learning improved test accuracy from 82.9% to <b>90.7%</b> (95.4% recall, 0.967 ROC-AUC). Flask app with secure login, scan history, Grad-CAM heatmaps and PDF reports.</p>
       <sub><code>Python</code> <code>TensorFlow</code> <code>Keras</code> <code>Flask</code> <code>SQLite</code> <code>OpenCV</code></sub>
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h3>🌾 CropHealth</h3>
       <b>Crop disease detection from leaf images</b>
-      <p>CNN-based web app with a disease knowledge base covering causes, symptoms, treatment and prevention, plus Grad-CAM visualization.</p>
+      <p>CNN-based web app with a disease knowledge base covering causes, symptoms, treatment and prevention, plus Grad-CAM visualization for model interpretability.</p>
       <sub><code>Python</code> <code>Flask</code> <code>TensorFlow</code> <code>CNN</code></sub>
-    </td>
-    <td width="33%" valign="top">
-      <h3>🚗 Car Price Predictor</h3>
-      <b>Used-car resale price prediction</b>
-      <p>Random Forest model with one-hot encoded features and an interactive Streamlit interface for real-time predictions.</p>
-      <sub><code>Python</code> <code>Scikit-learn</code> <code>Pandas</code> <code>Streamlit</code></sub>
     </td>
   </tr>
 </table>
@@ -100,11 +101,10 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🍔 Foody Zone</h3>
-      <b>Full-stack food delivery app</b>
-      <p>Node/Express backend with menu CRUD, category filter and search, cart with promo codes, delivery fee and tax calculation, order tracking, and JWT authentication. React frontend.</p>
-      <p><a href="https://github.com/arvindk91068/react-projects-foody-zone-fronted">Frontend repo</a></p>
-      <sub><code>React</code> <code>Node.js</code> <code>Express</code> <code>MongoDB</code> <code>JWT</code></sub>
+      <h3>🚗 Car Price Predictor</h3>
+      <b>Used-car resale price prediction</b>
+      <p>Random Forest model with one-hot encoded features and an interactive Streamlit interface for real-time predictions.</p>
+      <sub><code>Python</code> <code>Scikit-learn</code> <code>Pandas</code> <code>Streamlit</code></sub>
     </td>
     <td width="50%" valign="top">
       <h3>📊 Sales Analysis Dashboard</h3>
@@ -115,35 +115,74 @@
   </tr>
 </table>
 
+<table>
+  <tr>
+    <td width="100%" valign="top">
+      <h3>🍔 Foody Zone</h3>
+      <b>Full-stack food delivery app</b>
+      <p>Node/Express backend with menu CRUD, category filter and search, cart with promo codes, delivery fee and tax calculation, order tracking, and JWT authentication. React frontend.</p>
+      <p>
+        <a href="https://github.com/arvindk91068/react-projects-foody-zone-fronted">🔗 Frontend repo</a>
+      </p>
+      <sub><code>React</code> <code>Node.js</code> <code>Express</code> <code>MongoDB</code> <code>JWT</code></sub>
+    </td>
+  </tr>
+</table>
+
+> 🔗 **Repo links:** Replace the highlighted links above with the direct repository URLs for each project (I've kept your existing Foody Zone link intact).
+
 ---
 
 ## 🏆 Certifications
 
-- **Machine Learning with Python**, Cognitive Class (IBM Developer Skills Network), 2025
-- **SQL**, HackerRank, 2025
-- **JavaScript (Basic)**, HackerRank, 2025
-- **Introduction to Front-End Development**, Meta (Coursera), 2026
-- **Learn Python Programming: Beginner to Master**, Udemy, 2024
-- **Gemini Certified University Student**, Google for Education, 2026
+| Certification | Issuer | Year |
+|---|---|---|
+| Machine Learning with Python | Cognitive Class (IBM Developer Skills Network) | 2025 |
+| SQL | HackerRank | 2025 |
+| JavaScript (Basic) | HackerRank | 2025 |
+| Learn Python Programming: Beginner to Master | Udemy | 2024 |
+| Introduction to Front-End Development | Meta (Coursera) | 2026 |
+| Gemini Certified University Student | Google for Education | 2026 |
+
+---
 
 ## 🎓 Education
 
 | Qualification | Institute | Year | Score |
 |---|---|---|---|
-| B.Tech CSE (AI/ML & Data Science) | ABES Engineering College (AKTU) | 2023 to Expected 2027 | CGPA 7.0 |
+| B.Tech CSE (AI/ML & Data Science) | ABES Engineering College (AKTU) | 2023 – Expected 2027 | CGPA 7.0 |
 | Class 12th | SSSSS Inter College Bahuara | 2022 | 79% |
 | Class 10th | SSSSS Inter College Bahuara | 2020 | 70% |
 
 ---
 
-## 📊 GitHub Activity
+## 📊 GitHub Stats
 
 <p align="center">
-  <a href="https://github.com/arvindk91068"><img src="https://img.shields.io/github/followers/arvindk91068?label=Followers&style=for-the-badge&logo=github&color=6C63FF" alt="GitHub followers"></a>
+  <img src="https://github-readme-stats.vercel.app/api?username=arvindk91068&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6C63FF&icon_color=00C9A7&text_color=c9d1d9" alt="GitHub stats" height="165">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=arvindk91068&theme=tokyonight&hide_border=true&background=0D1117&ring=6C63FF&fire=00C9A7&currStreakLabel=6C63FF" alt="GitHub streak" height="165">
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=arvindk91068&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6C63FF&text_color=c9d1d9" alt="Top languages">
 </p>
 
 <p align="center">
   <img src="https://ghchart.rshah.org/6C63FF/arvindk91068" alt="GitHub contribution graph">
+</p>
+
+---
+
+## 🤝 Connect
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/arvind-kumar-bb7389296/"><img src="https://img.shields.io/badge/LinkedIn-6C63FF?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:shaharvind327@gmail.com"><img src="https://img.shields.io/badge/Email-00C9A7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://github.com/arvindk91068?tab=repositories"><img src="https://img.shields.io/badge/All%20Repos-181717?style=for-the-badge&logo=github&logoColor=white" alt="All repositories"></a>
+</p>
+
+<p align="center">
+  <i>⭐ If any of my projects helped you, a star would mean a lot!</i>
 </p>
 
 <p align="center">
