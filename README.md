@@ -1,12 +1,14 @@
-<h1 align="center">Hi, I'm Arvind Kumar 👋</h1>
-
 <p align="center">
-  <b>Final-year CSE (AI/ML & Data Science) student</b> building machine learning and web applications with Python
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,100:00C9A7&height=190&section=header&text=Arvind%20Kumar&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%2FML%20%7C%20Data%20Science%20%7C%20Web%20Development&descAlignY=58&descSize=16" alt="Arvind Kumar banner">
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/arvind-kumar-bb7389296/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:shaharvind327@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=6C63FF&center=true&vCenter=true&width=620&lines=Final-year+CSE+student+%28AI%2FML+%26+Data+Science%29;Python+%7C+Flask+%7C+TensorFlow;Building+AI+%2B+Web+projects" alt="Typing animation">
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/arvind-kumar-bb7389296/"><img src="https://img.shields.io/badge/LinkedIn-6C63FF?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:shaharvind327@gmail.com"><img src="https://img.shields.io/badge/Email-00C9A7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://github.com/arvindk91068"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 </p>
 
@@ -70,21 +72,48 @@
 
 ---
 
-## 🔥 Featured Projects
+## 🔥 Projects
 
-| Project | What it does | Tech |
-|---|---|---|
-| 🫁 **PulmoScan AI** | Detects pneumonia from chest X-rays. VGG16 transfer learning took test accuracy from 82.9% to **90.7%** (95.4% recall, 0.967 ROC-AUC). Flask app with secure login, scan history, Grad-CAM heatmaps and PDF reports. | Python, TensorFlow/Keras, Flask, SQLite, OpenCV |
-| 🌾 **CropHealth** | Identifies crop diseases from leaf images, with a knowledge base of causes, symptoms, treatment and prevention, plus Grad-CAM visualization. | Python, Flask, TensorFlow, CNN |
-| 🚗 **Car Price Predictor** | Predicts used-car resale prices using a Random Forest model with an interactive Streamlit interface. | Python, Scikit-learn, Pandas, Streamlit |
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>🫁 PulmoScan AI</h3>
+      <b>Pneumonia detection from chest X-rays</b>
+      <p>VGG16 transfer learning improved test accuracy from 82.9% to <b>90.7%</b> (95.4% recall, 0.967 ROC-AUC). Flask app with secure login, scan history, Grad-CAM heatmaps and PDF reports.</p>
+      <sub><code>Python</code> <code>TensorFlow</code> <code>Keras</code> <code>Flask</code> <code>SQLite</code> <code>OpenCV</code></sub>
+    </td>
+    <td width="33%" valign="top">
+      <h3>🌾 CropHealth</h3>
+      <b>Crop disease detection from leaf images</b>
+      <p>CNN-based web app with a disease knowledge base covering causes, symptoms, treatment and prevention, plus Grad-CAM visualization.</p>
+      <sub><code>Python</code> <code>Flask</code> <code>TensorFlow</code> <code>CNN</code></sub>
+    </td>
+    <td width="33%" valign="top">
+      <h3>🚗 Car Price Predictor</h3>
+      <b>Used-car resale price prediction</b>
+      <p>Random Forest model with one-hot encoded features and an interactive Streamlit interface for real-time predictions.</p>
+      <sub><code>Python</code> <code>Scikit-learn</code> <code>Pandas</code> <code>Streamlit</code></sub>
+    </td>
+  </tr>
+</table>
 
-## 🧪 More Projects
-
-| Project | What it does | Tech |
-|---|---|---|
-| 📊 **Sales Analysis Dashboard** | Cleans sales data, handles missing values and outliers, and builds interactive Power BI insights. | Python, Pandas, Matplotlib, Power BI |
-| 🎬 **TMDB Movie Analysis** | Regression and classification models to predict movie ratings and success, with genre and rating trend visuals. | Python, scikit-learn, NumPy, Matplotlib |
-| 🌐 **Full-Stack Web App** | React frontend with Node/Express backend, JWT authentication, REST APIs and MongoDB. | React, Node.js, Express, MongoDB |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🍔 Foody Zone</h3>
+      <b>Full-stack food delivery app</b>
+      <p>Node/Express backend with menu CRUD, category filter and search, cart with promo codes, delivery fee and tax calculation, order tracking, and JWT authentication. React frontend.</p>
+      <p><a href="https://github.com/arvindk91068/react-projects-foody-zone-fronted">Frontend repo</a></p>
+      <sub><code>React</code> <code>Node.js</code> <code>Express</code> <code>MongoDB</code> <code>JWT</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📊 Sales Analysis Dashboard</h3>
+      <b>Data cleaning and business insights</b>
+      <p>Cleans sales data, handles missing values and outliers, and builds interactive Power BI visualizations for decision-making.</p>
+      <sub><code>Python</code> <code>Pandas</code> <code>Matplotlib</code> <code>Power BI</code></sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -107,9 +136,16 @@
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Activity
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=arvindk91068&show_icons=true&theme=radical" alt="GitHub stats">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arvindk91068&layout=compact&theme=radical" alt="Top languages">
+  <a href="https://github.com/arvindk91068"><img src="https://img.shields.io/github/followers/arvindk91068?label=Followers&style=for-the-badge&logo=github&color=6C63FF" alt="GitHub followers"></a>
+</p>
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/6C63FF/arvindk91068" alt="GitHub contribution graph">
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,100:00C9A7&height=110&section=footer" alt="footer">
 </p>
